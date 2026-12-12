@@ -6,7 +6,7 @@
     "express": "^4.19.2",
     "express-rate-limit": "^8.7.5",
     "jsonwebtoken": "^9.0.2",
-    "mongodb": "^6.7.0",
+    "mongodb": "^7.9.0",
     "stripe": "^15.9.0"
   },
   "name": "server",
